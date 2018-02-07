@@ -1,0 +1,17 @@
+**Tutorial modellazione vasca**
+
+Come oggetto iniziale ho scelto un cilindro al quale ho dato numero di loop e gap holes utili alla poi successiva estrusione della faccia superiore. 
+
+!https://github.com/mattiarussian/labmod17_ex3/blob/master/img/tutorial/Cilindro.png!
+
+Utilizzando poi le immagini di riferimento ho modellato il cilindro secondo il profilo di metà vasca. Estrudendo la faccia superiore di questo ho poi dato la profondità e la curva interna ad essa. Ho infine cancellato la faccia superiore ed inferiore e frontale.
+
+!https://github.com/mattiarussian/labmod17_ex3/blob/master/img/tutorial/Met%C3%A0%20vasca.JPG!
+
+Avendo quindi metà vasca, l'ho dunque specchiata unendo tramite il comando bridge le facce centrali. Ho utilizzato poi il comando crease per rafforzare i bordi della base e ho aggiunto invece dei loop di sostegno dove invece la curva necessitava di un determinato sostegno (bordo superiore e alcuni punti interni all'oggetto). 
+
+!https://github.com/mattiarussian/labmod17_ex3/blob/master/img/tutorial/Vasca.JPG!
+
+Infine ho applicato il turbosmooth a due iterazioni. 
+
+!https://github.com/mattiarussian/labmod17_ex3/blob/master/img/tutorial/Vasca%20finale.JPG!
