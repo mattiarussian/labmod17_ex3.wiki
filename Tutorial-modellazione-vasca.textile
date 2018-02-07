@@ -1,4 +1,4 @@
-**Tutorial modellazione vasca**
+**Procedimento**
 
 Come oggetto iniziale ho scelto un cilindro al quale ho dato numero di loop e gap holes utili alla poi successiva estrusione della faccia superiore. 
 
